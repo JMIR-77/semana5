@@ -1,0 +1,2 @@
+﻿Pregunta 1: ¿Qué hace la ruta /mensaje/:nombre? Respuesta: Extrae un parámetro 'nombre' de la URL y devuelve un saludo personalizado.
+Pregunta 2: ¿Para qué podría servir en una aplicación comunitaria? Respuesta: Para saludar personalizadamente a cada miembro, mostrar perfiles de usuario, o crear páginas dinámicas por nombre de persona o grupo.
